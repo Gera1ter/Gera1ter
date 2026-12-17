@@ -96,6 +96,7 @@
 |:---:|:---|
 | 🕹️ **[NEON-ARCADE](https://github.com/Gera1ter/Neon-Arcade)** | Experimental neon browser game |
 | 📦 **[ABC](https://github.com/Gera1ter/Gera1ter/tree/main/ABC)** | Small university projects and experiments |
+| 🕹️ **[Sumerki-Areny]([https://github.com/Gera1ter/Gera1ter/tree/main/ABC](https://github.com/Gera1ter/Sumerki-Areny))** | Сумерки арены — игра в разработке |
 
 </div>
 
